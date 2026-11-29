@@ -15,7 +15,6 @@ import {
   FolderOpen,
   History,
   Layers,
-  MessageCircle,
   Minus,
   MoreHorizontal,
   Plus,
@@ -975,7 +974,7 @@ function App() {
       <div className="app-shell delivery-shell" style={{ '--delivery-scale': deliveryScale }}>
         <header className="delivery-header">
           <div className="delivery-title-wrap">
-            <div className="brand-mark small" aria-hidden="true"><MessageCircle size={28} strokeWidth={2.8} /><span /><span /><span /></div>
+            <div className="brand-mark small" aria-hidden="true"><img src="/icons/brand-v1/internal-128.png" alt="" /></div>
             <div>
               <strong>Talk Doc</strong>
               <span>{docTitle}</span>
@@ -1014,12 +1013,7 @@ function App() {
   return (
     <div className="app-shell">
       <header className="app-header">
-        <div className="brand-mark" aria-hidden="true">
-          <MessageCircle size={30} strokeWidth={2.8} />
-          <span />
-          <span />
-          <span />
-        </div>
+        <div className="brand-mark" aria-hidden="true"><img src="/icons/brand-v1/internal-128.png" alt="" /></div>
         <div className="title-stack">
           <h1>Talk Doc</h1>
           <input
