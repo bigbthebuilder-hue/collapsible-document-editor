@@ -60,3 +60,7 @@ replace or alter formatting in the full section.
 - The same checks run in GitHub Actions. Mobile emulation checks touch events
   and viewport layout; physical Android/iOS selection handles require a device
   check and are not represented as physical-device testing.
+
+## Approved application branding
+
+See [branding and update requirements](docs/branding.md), the [accepted standard](docs/Application-Branding-Standard-v1.md), and [asset provenance](docs/branding-assets.json).
