@@ -1,0 +1,39 @@
+{
+  "standard": "Application Branding Standard v1.0, accepted 2026-11-28",
+  "asset_revision": "brand-v1",
+  "approved_image": 22,
+  "assets": {
+    "public/icons/brand-v1/any-192.png": {
+      "master_path": "apps/talk-doc/pwa/talk-doc-any-192.png",
+      "sha256": "b788011a7e2a1b6280a4c458e943562983227fc6f9fdb6fcb1254b455e5a992b"
+    },
+    "public/icons/brand-v1/any-512.png": {
+      "master_path": "apps/talk-doc/pwa/talk-doc-any-512.png",
+      "sha256": "7d55c30cb2437f3c3b00277fbfde1eb0815298362f88cce48ad9104224ceac2b"
+    },
+    "public/icons/brand-v1/maskable-512.png": {
+      "master_path": "apps/talk-doc/pwa/talk-doc-maskable-512.png",
+      "sha256": "572c2bbc8c1e1601b09b1e51acdb555435a744898e9276fb46e277caea99f15a"
+    },
+    "public/icons/brand-v1/apple-touch-180.png": {
+      "master_path": "apps/talk-doc/apple/talk-doc-apple-touch-180.png",
+      "sha256": "d5ad25d17843524e34597da2655802cc2e403c92c65409177516072d1f6a96b9"
+    },
+    "public/icons/brand-v1/favicon-16.png": {
+      "master_path": "apps/talk-doc/favicon/favicon-16.png",
+      "sha256": "0f1ea1b8872df8e76f6bd8ae178cecf7059798b223a66ceca6dbfeed2698a8e4"
+    },
+    "public/icons/brand-v1/favicon-32.png": {
+      "master_path": "apps/talk-doc/favicon/favicon-32.png",
+      "sha256": "209d81d7611ec8907cc7d0a7e37880ded696ea90df5dbec6f7a841787a1f9fc0"
+    },
+    "public/icons/brand-v1/favicon.ico": {
+      "master_path": "apps/talk-doc/favicon/favicon.ico",
+      "sha256": "a9d07a8ed503fcac82f8e87cc1029f22065af66556627d02790fdadf6b316762"
+    },
+    "public/icons/brand-v1/internal-128.png": {
+      "master_path": "apps/talk-doc/png/talk-doc-128.png",
+      "sha256": "35c03c38ede07d0f9f6aeffa00f22b74454bc87fbe80767a53dc6eed48e1a8ba"
+    }
+  }
+}
